@@ -1,4 +1,4 @@
-![LabelLint — your skincare claim checker](labellint-banner.jpg)
+![LabelLint — your skincare claim checker](Labellint.png)
 
 # LabelLint
 
