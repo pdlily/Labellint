@@ -1,3 +1,5 @@
+![LabelLint — your skincare claim checker](assets/labellint-banner.jpg)
+
 # LabelLint
 
 A Python class project that checks skincare marketing claims across four regions — the United States, Canada, the European Union, and the United Kingdom — and scores each claim **green**, **yellow**, or **red**, with rewrite suggestions for claims that need work.
