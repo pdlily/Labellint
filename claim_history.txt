@@ -1,0 +1,10 @@
+2026-12-16 20:22:57	Heals dry skin	Serum	CA	COMPLIANT	GREEN	0	
+2026-12-16 20:22:57	Treats acne	Serum	US	NON-COMPLIANT	RED	90	try: helps improve the look of blemishes
+2026-12-16 20:23:29	treat acne scare	cream	CA	COMPLIANT	GREEN	0	
+2026-12-16 20:25:20	visible redness is reduced	Sunscreen	US	BORDERLINE	YELLOW	30	soften the claim so it talks about look or feel
+2026-12-16 21:24:05	visible darkspot is rduced	lotion	US	COMPLIANT	GREEN	0	
+2026-12-16 21:27:33	Heals dry skin	Serum	CA	COMPLIANT	GREEN	0	
+2026-12-16 21:28:43	repair broken skin	serum	US, CA, EU, UK	COMPLIANT	GREEN	0	
+2026-12-16 21:29:37	repair broken skin	serum	CA, EU	NON-COMPLIANT	RED	75	try: supports the look of the skin barrier
+2026-12-16 21:30:00	repair broken skin	serum	CA, UK	COMPLIANT	GREEN	0	
+2026-12-16 21:30:50	repair broken skin	serum	CA, EU	NON-COMPLIANT	RED	75	try: supports the look of the skin barrier

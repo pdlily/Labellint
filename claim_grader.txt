@@ -1,0 +1,6 @@
+Claim	US	CA	EU	UK
+skin looks healthy	GREEN	GREEN	GREEN	GREEN
+treat acne	RED	RED	RED	RED
+repairs dry skin	RED	GREEN	YELLOW	YELLOW
+replenishes the skin's moisture barrier	GREEN	GREEN	GREEN	GREEN
+repairs the skin's moisture barrier	RED	RED	YELLOW	YELLOW

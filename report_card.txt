@@ -1,0 +1,43 @@
+LABELLINT REPORT CARD
+*********************
+Claim checked: 12000
+GREEN:3364(28.0%)
+YELLOW:3429(28.6%)
+RED:5207(43.4%)
+
+Overall health score: 52/100
+
+Red flags by region: 
+ US: 2663
+ CA: 3062
+ EU: 1380
+ UK: 1383
+
+Red claims by product type
+ Sunscreen: 44.2% red
+ Nigh cream: 42.1% red
+ Cleanser: 43.0% red
+ Serum: 42.2% red
+ Moisturizer: 45.2% red
+ Acne treatment: 43.5% red
+
+Top trigger phrases: 
+  1. heals (1859 red flags)
+  2. stimulates collagen (1423 red flags)
+  3. repairs (950 red flags)
+  4. treats (737 red flags)
+  5. eczema (684 red flags)
+
+Fix-it list (red claims to fix first):
+ 1. Repairs dry skins with hyaluronic acid(Acne treatment,US,EU)
+ 2. Reduces scars every day(Acne treatment,US,CA,UK,EU)
+ 3. Repairs dry skins for sensitive skin(Nigh cream,US,EU)
+ 4. protects against UV damage with hyaluronic acid(Acne treatment,US,CA,EU, UK)
+ 5. Restores cellular structure with hyaluronic acid(Acne treatment,US,CA,UK,EU)
+ 6. Prevents breakouts for sensitive skin(Serum,US,CA,UK,EU)
+ 7. Cures breakouts every day(Moisturizer,CA)
+ 8. Cures breakouts for sensitive skin(Acne treatment,US,CA,EU, UK)
+ 9. Repairs dry skins in 7 days(Nigh cream,US,CA)
+ 10. protects against UV damage in 7 days(Moisturizer,US,CA,EU, UK)
+
+Checked in 0.15 seconds
